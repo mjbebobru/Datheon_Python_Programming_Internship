@@ -1,0 +1,281 @@
+{
+  "bot_name": "Aria",
+  "greetings": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon",
+    "good evening",
+    "greetings"
+  ],
+  "exit_commands": [
+    "bye",
+    "exit",
+    "quit",
+    "goodbye"
+  ],
+  "thanks": [
+    "thanks",
+    "thank you",
+    "thx",
+    "cheers"
+  ],
+  "faqs": [
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We operate Monday through Friday from 9:00 AM to 6:00 PM IST.",
+      "keywords": [
+        "hours",
+        "open",
+        "opening",
+        "closing",
+        "timing",
+        "schedule",
+        "available"
+      ],
+      "patterns": [
+        "\\b(business|working|opening|office|support)\\s+(hours|times)\\b",
+        "\\bwhen\\s+(are|do)\\s+you\\s+(open|close|operate)\\b",
+        "\\b(are|r)\\s+you\\s+(open|available)\\b"
+      ]
+    },
+    {
+      "question": "How do I submit my internship project?",
+      "answer": "You can submit your public GitHub repository link through your Student Workspace.",
+      "keywords": [
+        "submit",
+        "submission",
+        "project",
+        "github",
+        "repository",
+        "repo",
+        "upload"
+      ],
+      "patterns": [
+        "\\bsubmit\\b.*\\b(project|repo|repository|github|work)\\b",
+        "\\bhow\\b.*\\b(upload|turn\\s+in|hand\\s+in)\\b"
+      ]
+    },
+    {
+      "question": "When will I receive my certificate?",
+      "answer": "Certificates are reviewed and issued within 3-5 business days after your code review.",
+      "keywords": [
+        "certificate",
+        "certification",
+        "certificates",
+        "receive",
+        "issued"
+      ],
+      "patterns": [
+        "\\bcertificat(e|es|ion)\\b",
+        "\\bwhen\\b.*\\b(certificate|cert)\\b"
+      ]
+    },
+    {
+      "question": "How do I contact support?",
+      "answer": "You can reach our support team at support@example.com or through the Help tab in your Student Workspace. We reply within one business day.",
+      "keywords": [
+        "contact",
+        "email",
+        "reach",
+        "phone",
+        "help",
+        "support",
+        "talk",
+        "human",
+        "agent"
+      ],
+      "patterns": [
+        "\\b(contact|email|reach|call)\\b.*\\b(support|team|you|someone)\\b",
+        "\\b(talk|speak)\\s+(to|with)\\s+(a\\s+)?(human|person|agent|someone)\\b"
+      ]
+    },
+    {
+      "question": "How long does the internship last?",
+      "answer": "The internship runs for 8 weeks. You will receive your project brief on day one and have a code review in the final week.",
+      "keywords": [
+        "long",
+        "duration",
+        "weeks",
+        "months",
+        "last",
+        "length",
+        "internship"
+      ],
+      "patterns": [
+        "\\bhow\\s+long\\b.*\\b(internship|program|course)\\b",
+        "\\b(duration|length)\\b.*\\b(internship|program)\\b"
+      ]
+    },
+    {
+      "question": "Can I get an extension on my deadline?",
+      "answer": "Yes. Extensions of up to 7 days can be requested from your Student Workspace before the deadline passes. Requests after the deadline are reviewed case by case.",
+      "keywords": [
+        "extension",
+        "extend",
+        "deadline",
+        "late",
+        "delay",
+        "postpone",
+        "more time"
+      ],
+      "patterns": [
+        "\\b(extend|extension|postpone)\\b",
+        "\\b(miss|missed|missing)\\b.*\\bdeadline\\b",
+        "\\bmore\\s+time\\b"
+      ]
+    },
+    {
+      "question": "Is the internship paid?",
+      "answer": "The internship is unpaid, but successful interns receive a verified certificate and a letter of recommendation.",
+      "keywords": [
+        "paid",
+        "stipend",
+        "salary",
+        "payment",
+        "money",
+        "unpaid",
+        "compensation"
+      ],
+      "patterns": [
+        "\\b(paid|unpaid|stipend|salary|compensation)\\b",
+        "\\bdo\\s+you\\s+pay\\b"
+      ]
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Click 'Forgot password' on the login page and follow the link we email you. The link is valid for 30 minutes.",
+      "keywords": [
+        "password",
+        "reset",
+        "forgot",
+        "login",
+        "log in",
+        "locked",
+        "account"
+      ],
+      "patterns": [
+        "\\b(forgot|forget|reset|change|lost)\\b.*\\bpassword\\b",
+        "\\b(can'?t|cannot|unable\\s+to)\\s+(log\\s?in|sign\\s?in)\\b"
+      ]
+    }
+  ],
+  "responses": {
+    "greeting": "Hello! I'm {bot_name}, your support assistant. Ask me about our hours, project submission, certificates and more. Type 'help' to see topics, or 'bye' to leave.",
+    "thanks": "You're welcome! Is there anything else I can help with?",
+    "confirm": "I'm not completely sure, but did you mean: \"{question}\"? (yes/no)",
+    "confirm_yes": "Great, here's the answer:",
+    "confirm_no": "Sorry about that. Could you rephrase your question? Type 'help' to see what I can answer.",
+    "fallback": "I'm sorry, I didn't understand that. Could you rephrase it?",
+    "fallback_repeat": "I'm still having trouble understanding. Here is what I can help with:",
+    "empty": "Please type a question and I'll do my best to help.",
+    "goodbye": "Thanks for chatting. Goodbye!",
+    "ack": "Great! What else can I help you with?",
+    "negative": "No problem! If you need anything else, just ask, or type 'bye' to exit.",
+    "how_are_you": "I'm doing well, thanks for asking! How can I help you today?",
+    "who_are_you": "I'm {bot_name}, a rule-based support assistant. I can answer common questions about hours, submissions, certificates and more. Type 'help' to see everything.",
+    "can_do": "I can answer common questions about our hours, project submission, certificates, deadlines and more. Type 'help' to see the full list."
+  },
+  "acknowledgements": [
+    "okay",
+    "ok",
+    "okey",
+    "k",
+    "kk",
+    "sure",
+    "sure thing",
+    "alright",
+    "all right",
+    "got it",
+    "i see",
+    "understood",
+    "cool",
+    "great",
+    "nice",
+    "perfect",
+    "fine",
+    "awesome",
+    "good",
+    "sounds good",
+    "makes sense",
+    "noted",
+    "right",
+    "yes",
+    "yeah",
+    "yep",
+    "yup",
+    "yea",
+    "absolutely",
+    "definitely",
+    "of course",
+    "no problem",
+    "no worries",
+    "will do",
+    "that helps",
+    "that works",
+    "oh",
+    "ah",
+    "hmm",
+    "interesting",
+    "alrighty",
+    "gotcha",
+    "roger",
+    "thank you",
+    "thanks",
+    "thx"
+  ],
+  "negatives": [
+    "no",
+    "nope",
+    "nah",
+    "no more",
+    "nothing",
+    "nothing else",
+    "that's all",
+    "thats all",
+    "that is all",
+    "i'm good",
+    "im good",
+    "i am good",
+    "i'm fine",
+    "im fine",
+    "all good",
+    "not really",
+    "no i'm good",
+    "no im good",
+    "that's it",
+    "thats it",
+    "that will be all",
+    "all set",
+    "i'm all set",
+    "im all set"
+  ],
+  "small_talk": [
+    {
+      "patterns": [
+        "\\bhow\\s+(are|r)\\s+(you|u)\\b",
+        "\\bhow'?s\\s+it\\s+going\\b",
+        "\\bwhat'?s\\s+up\\b",
+        "\\bhow\\s+do\\s+you\\s+do\\b"
+      ],
+      "response": "how_are_you"
+    },
+    {
+      "patterns": [
+        "\\bwho\\s+(are|r)\\s+(you|u)\\b",
+        "\\bwhat\\s+(are|r)\\s+(you|u)\\b",
+        "\\byour\\s+name\\b",
+        "\\bare\\s+you\\s+(a\\s+)?(bot|human|robot|real)\\b"
+      ],
+      "response": "who_are_you"
+    },
+    {
+      "patterns": [
+        "\\bwhat\\s+can\\s+you\\s+(do|help)\\b",
+        "\\bhow\\s+can\\s+you\\s+help\\b"
+      ],
+      "response": "can_do"
+    }
+  ]
+}

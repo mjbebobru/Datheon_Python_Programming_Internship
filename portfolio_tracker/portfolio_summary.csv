@@ -1,0 +1,8 @@
+Timestamp,Ticker,Company,Sector,Shares,Avg Buy Price,Invested,Current Price,Market Value,Gain/Loss $,Gain/Loss %
+2026-11-11 19:27:45,AAPL,Apple Inc.,Information Technology,15,186.67,2800.00,225.50,3382.50,582.50,20.80
+2026-11-11 19:27:45,KO,Coca-Cola Company (The),Consumer Staples,25,60.00,1500.00,70.15,1753.75,253.75,16.92
+2026-11-11 19:27:45,MSFT,Microsoft,Information Technology,5,400.00,2000.00,425.30,2126.50,126.50,6.33
+2026-11-11 19:27:45,TSLA,"Tesla, Inc.",Consumer Discretionary,8,350.00,2800.00,320.40,2563.20,-236.80,-8.46
+2026-11-11 19:27:45,TOTAL,,,,,9100.00,,9825.95,725.95,7.98
+2026-11-11 19:41:27,XOM,ExxonMobil,Energy,25,4.00,100.00,115.80,2895.00,2795.00,2795.00
+2026-11-11 19:41:27,TOTAL,,,,,100.00,,2895.00,2795.00,2795.00
